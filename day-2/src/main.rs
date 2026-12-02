@@ -23,6 +23,7 @@ fn main() -> io::Result<()>{
 
         if dynamic_programming[current_p][next_waypoint_p] != 0 {
             dist_traveled += dynamic_programming[current_p][next_waypoint_p];
+            continue;
         }
         
         while next_waypoint != waypoints[current_p] {
