@@ -9,6 +9,12 @@ fn main() -> io::Result<()>{
         }
     }
 
+    println!("Counted {} squares", part_1(forrest));
+
+    Ok(())
+}
+
+fn part_1(forrest: [[char; 141]; 141]) -> i32 {
     let mut squares_counter = 0;
     let mut row_trees = Vec::new();
     for (i, row) in forrest.iter().enumerate() {
@@ -37,7 +43,5 @@ fn main() -> io::Result<()>{
         row_trees.clear();
     }
 
-    println!("Counted {} squares", squares_counter);
-
-    Ok(())
+    squares_counter
 }
